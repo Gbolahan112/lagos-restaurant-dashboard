@@ -1,0 +1,3465 @@
+[
+  {
+    "title": "Canada Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": "\u20a640,000\u201350,000",
+    "categoryName": "Restaurant",
+    "address": "70 Cemetery St, Adekunle, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Adekunle",
+    "street": "70 Cemetery St",
+    "city": "Lagos",
+    "postalCode": "101245",
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "",
+    "phoneUnformatted": "",
+    "claimThisBusiness": true,
+    "location": {
+      "lat": 6.4853865,
+      "lng": 3.385963
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 4.5,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJDz1tgxSNOxAR5_Xxnx9TkxI",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8d14836d3d0f:0x1293531f9ff1f5e7",
+    "cid": "1338504909551695335",
+    "reviewsCount": 47,
+    "imagesCount": 48,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.299Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "9\u202fAM to 6\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "9\u202fAM to 6\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "9\u202fAM to 6\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "9\u202fAM to 6\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "9\u202fAM to 6\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "9\u202fAM to 6\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "9\u202fAM to 6\u202fPM"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Accessibility": [
+        {
+          "Wheelchair accessible entrance": true
+        },
+        {
+          "Wheelchair accessible restroom": true
+        },
+        {
+          "Wheelchair accessible seating": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Alcohol": true
+        },
+        {
+          "Happy hour food": true
+        },
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Catering": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Bar onsite": true
+        },
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        },
+        {
+          "Quiet": true
+        },
+        {
+          "Trendy": true
+        }
+      ],
+      "Crowd": [
+        {
+          "College students": true
+        },
+        {
+          "Groups": true
+        },
+        {
+          "Tourists": true
+        }
+      ],
+      "Planning": [
+        {
+          "Accepts reservations": true
+        }
+      ],
+      "Payments": [
+        {
+          "Credit cards": true
+        },
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free parking lot": true
+        },
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Canada%20Restaurant&query_place_id=ChIJDz1tgxSNOxAR5_Xxnx9TkxI",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 1,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEGsJhBi-nYFFnDip51xC3ZIx_oz3XenI2mD3KrAqg6h4KAy54P_KbKTzU0rAAfbUwC1_uQ2nGi7FaP_HWh7VpMgXlVNh6y0wfvcceqzu8RZt3nPKfJhYBrLD-hoxks6YSuFURQC6H33rw7=w408-h720-k-no",
+    "kgmid": "/g/11snmb2vs5"
+  },
+  {
+    "title": "Mainland Jollof",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "5 Ibadan Street Ebute meta west, Lagos 101211, Nigeria",
+    "neighborhood": "Ebute Metta",
+    "street": "5 Ibadan Street Ebute meta west",
+    "city": "Lagos",
+    "postalCode": "101211",
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 809 995 5570",
+    "phoneUnformatted": "+2348099955570",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4831303,
+      "lng": 3.3779677
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 4.6,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJpawzZrKNOxAR33UY498oj9k",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8db26633aca5:0xd98f28dfe31875df",
+    "cid": "15676793769952835039",
+    "reviewsCount": 27,
+    "imagesCount": 97,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.301Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "7\u202fAM to 7\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "7\u202fAM to 7\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "7\u202fAM to 7\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "7\u202fAM to 7\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "7\u202fAM to 7\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "additionalOpeningHours": {
+      "Delivery": [
+        {
+          "day": "Monday",
+          "hours": "9\u202fAM\u20135\u202fPM"
+        },
+        {
+          "day": "Tuesday",
+          "hours": "9\u202fAM\u20135\u202fPM"
+        },
+        {
+          "day": "Wednesday",
+          "hours": "9\u202fAM\u20135\u202fPM"
+        },
+        {
+          "day": "Thursday",
+          "hours": "9\u202fAM\u20135\u202fPM"
+        },
+        {
+          "day": "Friday",
+          "hours": "9\u202fAM\u20135\u202fPM"
+        },
+        {
+          "day": "Saturday",
+          "hours": "9\u202fAM\u20135\u202fPM"
+        },
+        {
+          "day": "Sunday",
+          "hours": "Closed"
+        }
+      ]
+    },
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Alcohol": true
+        },
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Breakfast": true
+        },
+        {
+          "Brunch": true
+        },
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Catering": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Bar onsite": true
+        },
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        },
+        {
+          "Trendy": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Planning": [
+        {
+          "Accepts reservations": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mainland%20Jollof&query_place_id=ChIJpawzZrKNOxAR33UY498oj9k",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 2,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHNpYbzvgLfe8dJxWTy6SU6vXF5_-X-DqSPo31tHja7PF_8i3RceWHs8ar_h6-IdUxo8rlbGN2bukA-BZCO24ypPXAdkj7JEfUVbsZyNa5h62ZFbf0xVqe9GHpM9ELzHDt1Xmky=w408-h519-k-no",
+    "kgmid": "/g/11fmvdk0bv"
+  },
+  {
+    "title": "Mama Cass Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": "$$",
+    "categoryName": "Restaurant",
+    "address": "4 Market St, Ogun, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Ogun",
+    "street": "4 Market St",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 916 955 3276",
+    "phoneUnformatted": "+2349169553276",
+    "claimThisBusiness": true,
+    "location": {
+      "lat": 6.4815854,
+      "lng": 3.3878856
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 4.3,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJIfDeWH2LOxARZG7bWKGKdp0",
+    "categories": [
+      "Restaurant",
+      "Breakfast restaurant"
+    ],
+    "fid": "0x103b8b7d58def021:0x9d768aa158db6e64",
+    "cid": "11346408736791686756",
+    "reviewsCount": 13,
+    "imagesCount": 3,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.302Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Breakfast": true
+        },
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Breakfast": true
+        },
+        {
+          "Brunch": true
+        },
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Catering": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        },
+        {
+          "Trendy": true
+        }
+      ],
+      "Crowd": [
+        {
+          "College students": true
+        },
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mama%20Cass%20Restaurant&query_place_id=ChIJIfDeWH2LOxARZG7bWKGKdp0",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 3,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEZ7m7hZidwlLQfFghOQdUmU-NEF9d5tN6RrLp0TE2wY64hSJ3nkcWhKduM9hu5XvakEuNlP8zjO-JvxcXGoSYAjAumDtQyzSuDp3B23kVY5gatbtAl6B0Y59Fwd6PmyDcXfjMo=w408-h725-k-no",
+    "kgmid": "/g/1232z261p"
+  },
+  {
+    "title": "Ashandy Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "East, Church St, Ebute Metta, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Ebute Metta",
+    "street": "East, Church St",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "",
+    "phoneUnformatted": "",
+    "claimThisBusiness": true,
+    "location": {
+      "lat": 6.4852564,
+      "lng": 3.384643
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 4,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJzwhwLyyNOxARBron7LVLyAg",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8d2c2f7008cf:0x8c84bb5ec27ba06",
+    "cid": "632838992368744966",
+    "reviewsCount": 2,
+    "imagesCount": 19,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.302Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Catering": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Planning": [
+        {
+          "Accepts reservations": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free parking lot": true
+        },
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ashandy%20Restaurant&query_place_id=ChIJzwhwLyyNOxARBron7LVLyAg",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 4,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHwsJ_H18kU6EWZuy_x-D-cCGHD1yJQ13PRHBQrq6AbL0DF9IjVxho9Rm3WhdgtvnzxAYteueV-aOVX0n2OoKTJqNr9rzDC7Rv-CbDhmT4NCxmlr2BnRCOcqYUZ5_v8aTeGwbQ=w408-h272-k-no",
+    "kgmid": "/g/11j11398ql"
+  },
+  {
+    "title": "Cone Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "118 Murtala Muhammed Way, Yaba, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Yaba",
+    "street": "118 Murtala Muhammed Way",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 907 968 2507",
+    "phoneUnformatted": "+2349079682507",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.487369,
+      "lng": 3.3809229
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 4,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJBQny3CiNOxAR5PifFuqS0Lw",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8d28dcf20905:0xbcd092ea169ff8e4",
+    "cid": "13605536008385853668",
+    "reviewsCount": 2,
+    "imagesCount": 12,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.302Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "9\u202fAM to 5\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "9\u202fAM to 5\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "9\u202fAM to 5\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "9\u202fAM to 5\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "9\u202fAM to 5\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "9\u202fAM to 5\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        },
+        {
+          "Credit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cone%20Restaurant&query_place_id=ChIJBQny3CiNOxAR5PifFuqS0Lw",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 5,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGcrd14TPORh7_AU52jxgBMp8MpQK02jX2B0E8nNC4iCz3z2vmB6TxWDpe0VIG3_DSlJXnXdFVza0s-JKbRwHWWElfNOVxB8fTLQ6mYw5YyMeJp-QUrZBjInaEY-HHDUjLT62Advg=w408-h306-k-no",
+    "kgmid": "/g/11kjhhkch8"
+  },
+  {
+    "title": "Belly Dieners Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "53 Abeokuta St, Adekunle, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Adekunle",
+    "street": "53 Abeokuta St",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 813 730 8053",
+    "phoneUnformatted": "+2348137308053",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4876434,
+      "lng": 3.3850899
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": null,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJndSDBiuNOxARl1hCpNh-pR4",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8d2b0683d49d:0x1ea57ed8a4425897",
+    "cid": "2208310661228943511",
+    "reviewsCount": null,
+    "imagesCount": 3,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.302Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "7\u202fAM to 11:30\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "7\u202fAM to 11:30\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "7\u202fAM to 11:30\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "7\u202fAM to 11:30\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "7 to 11:30\u202fAM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "9\u202fAM to 11:30\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "10\u202fAM to 11:30\u202fPM"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Drive-through": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Alcohol": true
+        },
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Brunch": true
+        },
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        },
+        {
+          "Trendy": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Planning": [
+        {
+          "Accepts reservations": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Belly%20Dieners%20Restaurant&query_place_id=ChIJndSDBiuNOxARl1hCpNh-pR4",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 6,
+    "isAdvertisement": false,
+    "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_Kcjv0NDq2YBOpnyDvxnkg&cb_client=search.gws-prod.gps&w=408&h=240&yaw=293.46967&pitch=0&thumbfov=100",
+    "kgmid": "/g/11s7y2qd1f"
+  },
+  {
+    "title": "King James Resturant & Bar",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "Jebba St, Lagos Mainland, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Lagos Mainland",
+    "street": "Jebba St",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 907 319 1301",
+    "phoneUnformatted": "+2349073191301",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.483557,
+      "lng": 3.383178
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 3.8,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJIZoEVRuNOxARcIkdHRSGJQc",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8d1b55049a21:0x72586141d1d8970",
+    "cid": "514965153349732720",
+    "reviewsCount": 4,
+    "imagesCount": 5,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.302Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "10\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "8\u202fAM to 10\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Highlights": [
+        {
+          "Great beer selection": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Alcohol": true
+        },
+        {
+          "Beer": true
+        },
+        {
+          "Hard liquor": true
+        },
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        },
+        {
+          "Wine": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Bar onsite": true
+        },
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Credit cards": true
+        },
+        {
+          "Debit cards": true
+        },
+        {
+          "NFC mobile payments": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=King%20James%20Resturant%20%26%20Bar&query_place_id=ChIJIZoEVRuNOxARcIkdHRSGJQc",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 7,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGuzcYC98fzLt5bD9tNC7a8Dv9ngJVtLXLzpA5-3LaJuoyagVnLLx4NsnpokrnaFap9Fi4RqdfcZ08kFT-gf5Xpw6Mw2H3Pi7cY7cbXNhJ7os45EPLdUB33RXSl0ejovgzj9EMX=w408-h544-k-no",
+    "kgmid": "/g/11f7n2w0gh"
+  },
+  {
+    "title": "CJ Restaurant and Bar",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "17 Jones Street, Apapa Rd, Lagos, Nigeria",
+    "neighborhood": "Ebute Metta",
+    "street": "17 Jones Street, Apapa Rd",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 806 268 0270",
+    "phoneUnformatted": "+2348062680270",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4813281,
+      "lng": 3.3801323
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": null,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJA-Aa1qKLOxARYZq9jmYUe_o",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8ba2d61ae003:0xfa7b14668ebd9a61",
+    "cid": "18049042362331404897",
+    "reviewsCount": null,
+    "imagesCount": 1,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.302Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "9\u202fAM to 4\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "9\u202fAM to 4\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "9\u202fAM to 4\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "9\u202fAM to 4\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "9\u202fAM to 4\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "9\u202fAM to 4\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Highlights": [
+        {
+          "Great beer selection": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Alcohol": true
+        },
+        {
+          "Beer": true
+        },
+        {
+          "Hard liquor": true
+        },
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        },
+        {
+          "Wine": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Bar onsite": true
+        },
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Credit cards": true
+        },
+        {
+          "Debit cards": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=CJ%20Restaurant%20and%20Bar&query_place_id=ChIJA-Aa1qKLOxARYZq9jmYUe_o",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 8,
+    "isAdvertisement": false,
+    "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qnBYGGRlvjdTr52JDQW6gg&cb_client=search.gws-prod.gps&w=408&h=240&yaw=9.978926&pitch=0&thumbfov=100",
+    "kgmid": "/g/11jkpd9f_n"
+  },
+  {
+    "title": "O' Tomi Maxim Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "155 Borno Way, Ebute Metta, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Ebute Metta",
+    "street": "155 Borno Way",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 1860985",
+    "phoneUnformatted": "",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4889829,
+      "lng": 3.3809096
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 3,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJ2Y7SQM-NOxAR0TK7wP04g48",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8dcf40d28ed9:0x8f8338fdc0bb32d1",
+    "cid": "10341171831884165841",
+    "reviewsCount": 1,
+    "imagesCount": 1,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.302Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Alcohol": true
+        },
+        {
+          "Beer": true
+        },
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Catering": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=O'%20Tomi%20Maxim%20Restaurant&query_place_id=ChIJ2Y7SQM-NOxAR0TK7wP04g48",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 9,
+    "isAdvertisement": false,
+    "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vDR1yDAXwxCUN0IQFmIhTA&cb_client=search.gws-prod.gps&w=408&h=240&yaw=233.06143&pitch=0&thumbfov=100",
+    "kgmid": "/g/11rc7q9brr"
+  },
+  {
+    "title": "Omoroy Cuisine Restaurant, Yaba",
+    "subTitle": null,
+    "description": null,
+    "price": "\u20a61\u201310,000",
+    "categoryName": "Restaurant",
+    "address": "273, Borno way Adekunle, Yaba, Lagos 101212, Nigeria",
+    "neighborhood": "Yaba",
+    "street": "273, Borno way Adekunle",
+    "city": "Lagos",
+    "postalCode": "101212",
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 911 794 7707",
+    "phoneUnformatted": "+2349117947707",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4944012,
+      "lng": 3.3785854
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 4.8,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJgecydW6NOxAR6ckh_PHaA6g",
+    "categories": [
+      "Restaurant",
+      "African restaurant",
+      "Breakfast restaurant",
+      "Caterer",
+      "Family restaurant",
+      "Fast food restaurant",
+      "Fine dining restaurant"
+    ],
+    "fid": "0x103b8d6e7532e781:0xa803daf1fc21c9e9",
+    "cid": "12106760956154071529",
+    "reviewsCount": 183,
+    "imagesCount": 102,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.303Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "9\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "9\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "9\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "9\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "9\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "9\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "9\u202fAM to 9\u202fPM"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "From the business": [
+        {
+          "Identifies as women-owned": true
+        }
+      ],
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Highlights": [
+        {
+          "Great beer selection": true
+        },
+        {
+          "Sports": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Accessibility": [
+        {
+          "Wheelchair accessible entrance": true
+        },
+        {
+          "Wheelchair accessible parking lot": true
+        },
+        {
+          "Wheelchair accessible restroom": true
+        },
+        {
+          "Wheelchair accessible seating": true
+        },
+        {
+          "Assistive hearing loop": false
+        }
+      ],
+      "Offerings": [
+        {
+          "Alcohol": true
+        },
+        {
+          "All you can eat": true
+        },
+        {
+          "Beer": true
+        },
+        {
+          "Cocktails": true
+        },
+        {
+          "Happy hour food": true
+        },
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        },
+        {
+          "Wine": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Breakfast": true
+        },
+        {
+          "Brunch": true
+        },
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Catering": true
+        },
+        {
+          "Counter service": true
+        },
+        {
+          "Seating": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Bar onsite": true
+        },
+        {
+          "Gender-neutral restroom": true
+        },
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        },
+        {
+          "Romantic": true
+        },
+        {
+          "Trendy": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Family-friendly": true
+        },
+        {
+          "Groups": true
+        }
+      ],
+      "Planning": [
+        {
+          "Accepts reservations": true
+        }
+      ],
+      "Payments": [
+        {
+          "Credit cards": true
+        },
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        },
+        {
+          "Kids' menu": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free parking lot": true
+        },
+        {
+          "Free street parking": true
+        },
+        {
+          "Usually plenty of parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Omoroy%20Cuisine%20Restaurant%2C%20Yaba&query_place_id=ChIJgecydW6NOxAR6ckh_PHaA6g",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 10,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEyxpaREcT3RPLTjKcCiplNHiEFe4dJ84Nka2GiC0_NUTn4ytdlIEMPeJNQF3z9u-sQlb-CL5JLsEYG4B47-U0dyyfsBY7YfcLMmEXo3dV-ICwmxp1mKeLhl15jpe-YzU0C7oBI=w408-h272-k-no",
+    "kgmid": "/g/11st73bs9r"
+  },
+  {
+    "title": "Marhaba International Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "13 Lagos St, Ebute Metta, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Ebute Metta",
+    "street": "13 Lagos St",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "",
+    "phoneUnformatted": "",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4871921,
+      "lng": 3.3817322
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": null,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJF3ty7J2NOxARyKMS_iC76YE",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8d9dec727b17:0x81e9bb20fe12a3c8",
+    "cid": "9361219050842268616",
+    "reviewsCount": null,
+    "imagesCount": 1,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.303Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Marhaba%20International%20Restaurant&query_place_id=ChIJF3ty7J2NOxARyKMS_iC76YE",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 11,
+    "isAdvertisement": false,
+    "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=AcT0kSFevpWKwEVg4QhC7Q&cb_client=search.gws-prod.gps&w=408&h=240&yaw=262.67392&pitch=0&thumbfov=100",
+    "kgmid": "/g/11tct_nv4x"
+  },
+  {
+    "title": "Marhaba International Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "40 Herbert Macaulay St, Ebute Metta, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Ebute Metta",
+    "street": "40 Herbert Macaulay St",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "",
+    "phoneUnformatted": "",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4821261,
+      "lng": 3.3864168
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": null,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJ_b1dBIKNOxARoJuENZdgTt8",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8d82045dbdfd:0xdf4e609735849ba0",
+    "cid": "16090904721195572128",
+    "reviewsCount": null,
+    "imagesCount": 1,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.303Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Catering": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Marhaba%20International%20Restaurant&query_place_id=ChIJ_b1dBIKNOxARoJuENZdgTt8",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 12,
+    "isAdvertisement": false,
+    "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MouWZmh_w0vyi4uZ4Zkt9w&cb_client=search.gws-prod.gps&w=408&h=240&yaw=85.08039&pitch=0&thumbfov=100",
+    "kgmid": "/g/11s7ntbb03"
+  },
+  {
+    "title": "Sisi Alabula Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "123 Apapa Rd, Mainland, costain, Lagos 100001, Lagos, Nigeria",
+    "neighborhood": "costain",
+    "street": "123 Apapa Rd, Mainland",
+    "city": "Lagos",
+    "postalCode": "100001",
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 818 931 4471",
+    "phoneUnformatted": "+2348189314471",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4818523,
+      "lng": 3.3733883
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 5,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJMzXxdQ-TOxARNuz5gZRFyyg",
+    "categories": [
+      "Restaurant",
+      "Bar"
+    ],
+    "fid": "0x103b930f75f13533:0x28cb459481f9ec36",
+    "cid": "2939519685927496758",
+    "reviewsCount": 1,
+    "imagesCount": 38,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.303Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "From the business": [
+        {
+          "Identifies as women-owned": true
+        }
+      ],
+      "Service options": [
+        {
+          "Outdoor seating": true
+        },
+        {
+          "Delivery": true
+        },
+        {
+          "Onsite services": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Highlights": [
+        {
+          "Fireplace": true
+        },
+        {
+          "Live music": true
+        },
+        {
+          "Sports": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Alcohol": true
+        },
+        {
+          "All you can eat": true
+        },
+        {
+          "Beer": true
+        },
+        {
+          "Cocktails": true
+        },
+        {
+          "Coffee": true
+        },
+        {
+          "Hard liquor": true
+        },
+        {
+          "Late-night food": true
+        },
+        {
+          "Small plates": true
+        },
+        {
+          "Wine": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Seating": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Bar onsite": true
+        },
+        {
+          "Restroom": true
+        },
+        {
+          "Wi-Fi": true
+        },
+        {
+          "Paid Wi-Fi": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Planning": [
+        {
+          "Accepts reservations": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        },
+        {
+          "NFC mobile payments": true
+        },
+        {
+          "Credit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        },
+        {
+          "High chairs": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free parking lot": true
+        },
+        {
+          "Free street parking": true
+        },
+        {
+          "On-site parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sisi%20Alabula%20Restaurant&query_place_id=ChIJMzXxdQ-TOxARNuz5gZRFyyg",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 13,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFLZkomvUdRQoTwAA-CC6aqzjQUHNenzme4jqb-6Q_ZntdjIZhd-SsKewYWcUrc2G3P5J-V4-tGSpE2Z6u6m7E5XWxhgCLx-AvxONjpXApb98lmrCAzLFXbWQZLWVo8iYlBvOW1nA=w408-h510-k-no",
+    "kgmid": "/g/11sj53svns"
+  },
+  {
+    "title": "Feedwell Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "F9JH+72C, Brickfield Rd, Ebute Metta, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Ebute Metta",
+    "street": "F9JH+72C, Brickfield Rd",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "",
+    "phoneUnformatted": "",
+    "claimThisBusiness": true,
+    "location": {
+      "lat": 6.4806793,
+      "lng": 3.377519
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 1.5,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJj48ZaYCLOxAR9sCAV7VYKwY",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8b8069198f8f:0x62b58b55780c0f6",
+    "cid": "444546524106506486",
+    "reviewsCount": 2,
+    "imagesCount": 2,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.303Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Feedwell%20Restaurant&query_place_id=ChIJj48ZaYCLOxAR9sCAV7VYKwY",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 14,
+    "isAdvertisement": false,
+    "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=tjnv9c6PgdnG4FM9dElZWQ&cb_client=search.gws-prod.gps&w=408&h=240&yaw=159.56554&pitch=0&thumbfov=100",
+    "kgmid": "/g/11gbt_807h"
+  },
+  {
+    "title": "Azubuike restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "32 Ondo St, Oke Ira, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Oke Ira",
+    "street": "32 Ondo St",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "",
+    "phoneUnformatted": "",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4820631,
+      "lng": 3.3771815
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": null,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJEZD1olaNOxARW_Nq9m3rHJw",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8d56a2f59011:0x9c1ceb6df66af35b",
+    "cid": "11249124826782823259",
+    "reviewsCount": null,
+    "imagesCount": 1,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.303Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Azubuike%20restaurant&query_place_id=ChIJEZD1olaNOxARW_Nq9m3rHJw",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 15,
+    "isAdvertisement": false,
+    "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=p-75m02H9kVoRaotwbPoJA&cb_client=search.gws-prod.gps&w=408&h=240&yaw=339.6328&pitch=0&thumbfov=100",
+    "kgmid": "/g/11rgzr1scf"
+  },
+  {
+    "title": "O'jez Hotels & Suits",
+    "subTitle": null,
+    "description": null,
+    "price": "$20",
+    "categoryName": "Hotel",
+    "address": "43b Jones St, Ebute Metta, Lagos 102101, Lagos, Nigeria",
+    "neighborhood": "Ebute Metta",
+    "street": "43b Jones St",
+    "city": "Lagos",
+    "postalCode": "102101",
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 908 843 2244",
+    "phoneUnformatted": "+2349088432244",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4826917,
+      "lng": 3.3798961
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 3.8,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJCaopGBSNOxARrT3OS0okDYk",
+    "categories": [
+      "Hotel",
+      "Chinese restaurant",
+      "Delivery Chinese restaurant"
+    ],
+    "fid": "0x103b8d141829aa09:0x890d244a4bce3dad",
+    "cid": "9875589459411353005",
+    "reviewsCount": 127,
+    "imagesCount": 91,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.303Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": "Hotel",
+    "checkInDate": "2026-04-18",
+    "checkOutDate": "2026-04-19",
+    "similarHotelsNearby": [
+      {
+        "name": "Midcity Hotel",
+        "rating": 3,
+        "reviews": 10,
+        "description": null,
+        "price": null
+      },
+      {
+        "name": "Sharrylesh Hotel",
+        "rating": 3.9,
+        "reviews": 144,
+        "description": null,
+        "price": null
+      },
+      {
+        "name": "Corner Hotel Limited",
+        "rating": 3.8,
+        "reviews": 54,
+        "description": null,
+        "price": null
+      },
+      {
+        "name": "Roof Top Hotel",
+        "rating": 3.8,
+        "reviews": 11,
+        "description": null,
+        "price": null
+      },
+      {
+        "name": "SP Continental Hotel",
+        "rating": 4,
+        "reviews": 96,
+        "description": null,
+        "price": null
+      },
+      {
+        "name": "Elomaz Hotel",
+        "rating": 4.2,
+        "reviews": 6,
+        "description": null,
+        "price": null
+      }
+    ],
+    "hotelAds": [],
+    "openingHours": [],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Amenities": [
+        {
+          "Free Wi-Fi": true
+        },
+        {
+          "Free breakfast": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=O'jez%20Hotels%20%26%20Suits&query_place_id=ChIJCaopGBSNOxARrT3OS0okDYk",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 16,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGTXiwG9x9YcEKeER0vr9XBG_Hm19q83sob-Nyj8Col80jr_ZN--pgEhzqA07TKWSDt2z6ze6xqnLIz_ksZf5eVaHYHsiNolqOZVhoq-fhD8v1g1zQszOT5pkcRNbEfbvNJJK09=w408-h305-k-no",
+    "kgmid": "/g/11rcldt1kq"
+  },
+  {
+    "title": "Marhaba International Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "No 5A, Jonah Lane, Off Holloway ST, Alakoro, Lagos, Nigeria",
+    "neighborhood": "Alakoro",
+    "street": "No 5A, Jonah Lane, Off Holloway ST",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "",
+    "phoneUnformatted": "",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4621121,
+      "lng": 3.3838603
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 5,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJOYYg0JyLOxARsT77tdsfnaM",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8b9cd0208639:0xa39d1fdbb5fb3eb1",
+    "cid": "11789614428037267121",
+    "reviewsCount": 1,
+    "imagesCount": 1,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.304Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "8\u202fAM to 9\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Marhaba%20International%20Restaurant&query_place_id=ChIJOYYg0JyLOxARsT77tdsfnaM",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 18,
+    "isAdvertisement": false,
+    "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=6lwdmUdMjy22Qbd5C6GAPQ&cb_client=search.gws-prod.gps&w=408&h=240&yaw=65.44389&pitch=0&thumbfov=100",
+    "kgmid": "/g/11s7ntrg_h"
+  },
+  {
+    "title": "Iya Roy Restaurant Ebute Ematta",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "F9RH+RQQ, Ayodele St, Adekunle, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Adekunle",
+    "street": "F9RH+RQQ, Ayodele St",
+    "city": "Lagos",
+    "postalCode": "101245",
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 906 502 7437",
+    "phoneUnformatted": "+2349065027437",
+    "claimThisBusiness": true,
+    "location": {
+      "lat": 6.4920754,
+      "lng": 3.3794724
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": null,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJhZW-WgCNOxARKov-IClfjx0",
+    "categories": [
+      "Restaurant"
+    ],
+    "fid": "0x103b8d005abe9585:0x1d8f5f2920fe8b2a",
+    "cid": "2130025779021384490",
+    "reviewsCount": null,
+    "imagesCount": 1,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.304Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "2:30\u202fAM to 11\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "2:30\u202fAM to 11\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "2:30\u202fAM to 11\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "2:30\u202fAM to 11\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "2:30\u202fAM to 11\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "Closed"
+      },
+      {
+        "day": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Iya%20Roy%20Restaurant%20Ebute%20Ematta&query_place_id=ChIJhZW-WgCNOxARKov-IClfjx0",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 19,
+    "isAdvertisement": false,
+    "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rSymSVufYYPlcnZ28UqAdg&cb_client=search.gws-prod.gps&w=408&h=240&yaw=240.18988&pitch=0&thumbfov=100",
+    "kgmid": "/g/11w_jmx450"
+  },
+  {
+    "title": "Manna Buka Restaurant",
+    "subTitle": null,
+    "description": null,
+    "price": null,
+    "categoryName": "Restaurant",
+    "address": "Moshood Abiola Way, Ebute Metta, Lagos 101245, Lagos, Nigeria",
+    "neighborhood": "Ebute Metta",
+    "street": "Moshood Abiola Way",
+    "city": "Lagos",
+    "postalCode": null,
+    "state": "Lagos",
+    "countryCode": "NG",
+    "phone": "+234 704 648 9169",
+    "phoneUnformatted": "+2347046489169",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4819163,
+      "lng": 3.3726912
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 3.1,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJXYo0YIeLOxARZuEvWSJrRfs",
+    "categories": [
+      "Restaurant",
+      "Breakfast restaurant"
+    ],
+    "fid": "0x103b8b8760348a5d:0xfb456b22592fe166",
+    "cid": "18105995672182317414",
+    "reviewsCount": 15,
+    "imagesCount": 4,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.304Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "8\u202fAM to 8\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "8\u202fAM to 8\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "8\u202fAM to 8\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "8\u202fAM to 8\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "8\u202fAM to 8\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "8\u202fAM to 8\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "8\u202fAM to 8\u202fPM"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Breakfast": true
+        },
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Accessibility": [
+        {
+          "Wheelchair accessible entrance": true
+        },
+        {
+          "Wheelchair accessible parking lot": true
+        },
+        {
+          "Wheelchair accessible restroom": true
+        },
+        {
+          "Wheelchair accessible seating": true
+        }
+      ],
+      "Offerings": [
+        {
+          "All you can eat": true
+        },
+        {
+          "Happy hour food": true
+        },
+        {
+          "Quick bite": true
+        },
+        {
+          "Small plates": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Breakfast": true
+        },
+        {
+          "Brunch": true
+        },
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Catering": true
+        },
+        {
+          "Dessert": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        }
+      ],
+      "Planning": [
+        {
+          "Brunch reservations recommended": true
+        },
+        {
+          "Lunch reservations recommended": true
+        },
+        {
+          "Accepts reservations": true
+        }
+      ],
+      "Payments": [
+        {
+          "Debit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        },
+        {
+          "Kids' menu": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free parking lot": true
+        },
+        {
+          "Free street parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Manna%20Buka%20Restaurant&query_place_id=ChIJXYo0YIeLOxARZuEvWSJrRfs",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.3855883537946667,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 20,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE_RTzUa9Zi-U3i2X4zV16J1GsucrpO2njbr8-I1iWSI182fPVvQx8kTg-vQ0T6BM4CiwpsPmYEuh9vvTaUz72OtuK9cWHz_TmHFeQT5dXfrx85Gbs2m4CXPQoNP0tpLfdpPyYG=w408-h408-k-no",
+    "kgmid": "/g/11cn2k9cbx"
+  },
+  {
+    "title": "Ekaabo Restaurant and Terrace",
+    "subTitle": null,
+    "description": null,
+    "price": "\u20a625,000\u201330,000",
+    "categoryName": "Restaurant",
+    "address": "52b Kofo Abayomi St, Eti-Osa, Lagos 001111, Lagos, Nigeria",
+    "neighborhood": "Eti-Osa",
+    "street": "52b Kofo Abayomi St",
+    "city": "Lagos",
+    "postalCode": "001111",
+    "state": "Lagos",
+    "countryCode": "NG",
+    "website": "http://www.thelagoscontinental.com/",
+    "phone": "",
+    "phoneUnformatted": "",
+    "claimThisBusiness": false,
+    "location": {
+      "lat": 6.4347783,
+      "lng": 3.4228639
+    },
+    "locatedIn": null,
+    "floor": null,
+    "plusCode": null,
+    "menu": null,
+    "totalScore": 4.8,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "placeId": "ChIJL5CVlyv1OxARnqsJN4m2U3A",
+    "categories": [
+      "Restaurant",
+      "Bar"
+    ],
+    "fid": "0x103bf52b9795902f:0x7053b6893709ab9e",
+    "cid": "8094013655765068702",
+    "reviewsCount": 72,
+    "imagesCount": 67,
+    "imageCategories": [],
+    "scrapedAt": "2026-04-18T11:51:49.813Z",
+    "reserveTableUrl": null,
+    "googleFoodUrl": null,
+    "hotelStars": null,
+    "checkInDate": null,
+    "checkOutDate": null,
+    "hotelAds": [],
+    "openingHours": [
+      {
+        "day": "Monday",
+        "hours": "6\u202fAM to 10:30\u202fPM"
+      },
+      {
+        "day": "Tuesday",
+        "hours": "6\u202fAM to 10:30\u202fPM"
+      },
+      {
+        "day": "Wednesday",
+        "hours": "6\u202fAM to 10:30\u202fPM"
+      },
+      {
+        "day": "Thursday",
+        "hours": "6\u202fAM to 10:30\u202fPM"
+      },
+      {
+        "day": "Friday",
+        "hours": "6\u202fAM to 11\u202fPM"
+      },
+      {
+        "day": "Saturday",
+        "hours": "6\u202fAM to 11\u202fPM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "6\u202fAM to 10:30\u202fPM"
+      }
+    ],
+    "peopleAlsoSearch": [],
+    "placesTags": [],
+    "reviewsTags": [],
+    "additionalInfo": {
+      "Service options": [
+        {
+          "Delivery": true
+        },
+        {
+          "Takeout": true
+        },
+        {
+          "Dine-in": true
+        }
+      ],
+      "Highlights": [
+        {
+          "Great beer selection": true
+        },
+        {
+          "Great cocktails": true
+        },
+        {
+          "Great coffee": true
+        },
+        {
+          "Great dessert": true
+        },
+        {
+          "Great wine list": true
+        },
+        {
+          "Live music": true
+        }
+      ],
+      "Popular for": [
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Solo dining": true
+        }
+      ],
+      "Accessibility": [
+        {
+          "Wheelchair accessible restroom": true
+        }
+      ],
+      "Offerings": [
+        {
+          "Alcohol": true
+        },
+        {
+          "All you can eat": true
+        },
+        {
+          "Beer": true
+        },
+        {
+          "Cocktails": true
+        },
+        {
+          "Coffee": true
+        },
+        {
+          "Hard liquor": true
+        },
+        {
+          "Late-night food": true
+        },
+        {
+          "Organic dishes": true
+        },
+        {
+          "Quick bite": true
+        },
+        {
+          "Salad bar": true
+        },
+        {
+          "Small plates": true
+        },
+        {
+          "Vegetarian options": true
+        },
+        {
+          "Wine": true
+        }
+      ],
+      "Dining options": [
+        {
+          "Breakfast": true
+        },
+        {
+          "Brunch": true
+        },
+        {
+          "Lunch": true
+        },
+        {
+          "Dinner": true
+        },
+        {
+          "Catering": true
+        },
+        {
+          "Dessert": true
+        },
+        {
+          "Seating": true
+        },
+        {
+          "Table service": true
+        }
+      ],
+      "Amenities": [
+        {
+          "Bar onsite": true
+        },
+        {
+          "Restroom": true
+        }
+      ],
+      "Atmosphere": [
+        {
+          "Casual": true
+        },
+        {
+          "Cozy": true
+        },
+        {
+          "Romantic": true
+        },
+        {
+          "Trendy": true
+        }
+      ],
+      "Crowd": [
+        {
+          "Groups": true
+        },
+        {
+          "Tourists": true
+        }
+      ],
+      "Planning": [
+        {
+          "Accepts reservations": true
+        }
+      ],
+      "Payments": [
+        {
+          "Credit cards": true
+        },
+        {
+          "Debit cards": true
+        },
+        {
+          "NFC mobile payments": true
+        },
+        {
+          "Credit cards": true
+        }
+      ],
+      "Children": [
+        {
+          "Good for kids": true
+        },
+        {
+          "High chairs": true
+        }
+      ],
+      "Parking": [
+        {
+          "Free parking lot": true
+        },
+        {
+          "Usually plenty of parking": true
+        }
+      ]
+    },
+    "gasPrices": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ekaabo%20Restaurant%20and%20Terrace&query_place_id=ChIJL5CVlyv1OxARnqsJN4m2U3A",
+    "searchPageUrl": "https://www.google.com/maps/search/restaurants/@6.48066981002325,3.4027706462053313,16z?hl=en",
+    "searchString": "restaurants",
+    "language": "en",
+    "rank": 4,
+    "isAdvertisement": false,
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF6BnUgwWPLN68g2Ypw_nhCxWHri_X_qoeaikEbzNJksoQN2IlMUNDCTCoGr3NluQ7TpdcmO9lgscbO5pEFrO1umLmtDotnbU5ThAqrLTN0K1impD1fv27-MTQtOqufKW64Hbxl7Q=w408-h272-k-no",
+    "kgmid": "/g/11h0vpx_8c"
+  }
+]
